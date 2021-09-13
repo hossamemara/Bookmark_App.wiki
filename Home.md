@@ -4,16 +4,14 @@ This Site For Cinema Contents Like Trending Movies and Series Also Have Most Pop
         
 Frontend Technologies
       
-            
-            HTML5
-           CSS3
-           Bootstrap
-            Type Script
-           Angular Framework
-    SASS
-       
-            
-                       For Quick Start Use :
+1. HTML5
+2. CSS3
+3. Bootstrap
+4. Type Script
+5. Angular Framework
+6. SASS
+  
+For Quick Start Use :
        User : hossam.emara759@gmail.org
        Pass : Eng_01128    
             
